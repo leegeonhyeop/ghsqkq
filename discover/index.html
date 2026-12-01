@@ -335,20 +335,6 @@ button:active,.card:active,.nav a:active,.tabbar a:active,.dcard:active{transfor
 .crewverify{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--sage-wash);font-size:12.5px}.crewverify.no{background:var(--clay-soft)}
 .vchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.vchips span{font-size:11px;padding:2px 7px;border-radius:999px;background:#fff}.vchips .no{color:var(--clay-press)}
 .skip{align-self:center;font-size:12px;font-weight:700;color:var(--husk);background:#fff;box-shadow:var(--sh-card);border-radius:999px;padding:6px 12px}
-
-/* ---------- 첫 화면 배경: 직접 찍은 음식 사진 2장 (2026-12) ----------
-   왼쪽 반은 덮밥, 오른쪽 반은 카레. 가운데로 갈수록 크림색 막이 진해져 글자가 잘 보인다.
-   폰에서는 덮밥 사진 한 장만 깐다. 되돌리려면 이 블록만 지우면 된다. */
-.hero:before,.hero:after{content:"";position:absolute;top:0;bottom:0;width:50%;inset-inline:auto;z-index:0;background-repeat:no-repeat;height:auto}
-.hero:before{left:0;right:auto;background-image:linear-gradient(180deg,rgba(250,247,242,0) 72%,var(--canvas) 100%),linear-gradient(90deg,rgba(250,247,242,.12) 0%,rgba(250,247,242,.6) 32%,rgba(250,247,242,.95) 62%),url(hero-donburi.webp);background-size:cover;background-position:0 0,0 0,left center}
-.hero:after{right:0;left:auto;background-image:linear-gradient(180deg,rgba(250,247,242,0) 72%,var(--canvas) 100%),linear-gradient(270deg,rgba(250,247,242,.12) 0%,rgba(250,247,242,.6) 32%,rgba(250,247,242,.95) 62%),url(hero-curry.webp);background-size:cover;background-position:0 0,0 0,center 22%}
-.hero>.wrap{position:relative;z-index:1}
-.hero{padding-bottom:80px}
-@media (max-width:900px){
-  .hero:before{width:100%;background-image:linear-gradient(180deg,rgba(250,247,242,0) 78%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.82),rgba(250,247,242,.82)),url(hero-donburi.webp);background-position:0 0,0 0,center}
-  .hero:after{display:none}
-  .hero{padding-bottom:48px}
-}
 </style>
 </head>
 <body>
