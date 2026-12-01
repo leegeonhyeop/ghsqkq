@@ -344,6 +344,11 @@ button:active,.card:active,.nav a:active,.tabbar a:active,.dcard:active{transfor
 @media (max-width:900px){
   .hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 78%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.84),rgba(250,247,242,.84)),url(hero-brunch.webp);background-position:0 0,0 0,center;padding-bottom:48px}
 }
+
+/* ---------- 덜 둥근 모서리 (2026-12) ----------
+   카드 24px→12px, 썸네일 16px→8px, 태그(알약 모양)→6px. 되돌리려면 이 블록만 지우면 된다. */
+:root{--r-xl:12px;--r-lg:8px}
+.tag{border-radius:6px}
 </style>
 </head>
 <body>
