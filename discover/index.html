@@ -336,13 +336,13 @@ button:active,.card:active,.nav a:active,.tabbar a:active,.dcard:active{transfor
 .vchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.vchips span{font-size:11px;padding:2px 7px;border-radius:999px;background:#fff}.vchips .no{color:var(--clay-press)}
 .skip{align-self:center;font-size:12px;font-weight:700;color:var(--husk);background:#fff;box-shadow:var(--sh-card);border-radius:999px;padding:6px 12px}
 
-/* ---------- 첫 화면 배경: 식탁 사진 (2026-12) ----------
-   사진 위에 크림색 막을 덮어 글자가 잘 보이게 한다. 가운데는 진하게, 가장자리는 옅게. 아래쪽은 바탕색으로 이어진다.
-   되돌리려면 이 블록만 지우면 된다. */
-.hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 72%,var(--canvas) 100%),radial-gradient(ellipse 56% 62% at 50% 46%,rgba(250,247,242,.94) 0%,rgba(250,247,242,.85) 55%,rgba(250,247,242,.4) 100%),url(hero-brunch.webp);background-size:cover;background-position:center;padding-bottom:80px}
+/* ---------- 첫 화면 배경: 한상 사진 (2026-12) ----------
+   세로 사진을 넓은 화면에 맞추려고, 왼쪽은 같은 삼베 식탁보 무늬로 채우고 사진은 오른쪽에 자르지 않고 놓은 이미지(2600x1000)다.
+   글자 뒤는 크림색 막을 덮어 잘 보이게 한다. 되돌리려면 이 블록만 지우면 된다. */
+.hero{background-color:#C9AE86;background-image:linear-gradient(180deg,rgba(250,247,242,0) 74%,var(--canvas) 100%),radial-gradient(ellipse 46% 64% at 44% 46%,rgba(250,247,242,.93) 0%,rgba(250,247,242,.8) 55%,rgba(250,247,242,.15) 100%),url(hero-hansang.webp);background-size:cover;background-position:0 0,0 0,right center;padding-bottom:80px}
 .hero:before{display:none}
 @media (max-width:900px){
-  .hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 78%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.84),rgba(250,247,242,.84)),url(hero-brunch.webp);background-position:0 0,0 0,center;padding-bottom:48px}
+  .hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 78%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.8),rgba(250,247,242,.8)),url(hero-hansang.webp);background-position:0 0,0 0,94% center;padding-bottom:48px}
 }
 
 /* ---------- 덜 둥근 모서리 (2026-12) ----------
