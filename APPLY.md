@@ -3,6 +3,30 @@
 `leegeonhyeop/ghsqkq`(연습용 복사본)에서 고친 내용을 **실제 사이트 저장소**에 옮기는 방법이에요.
 GitHub 웹사이트에서만 해도 되고, 10분이면 끝나요.
 
+## ⭐ 가장 쉬운 방법: 내려받아서 올리기 (5분)
+
+**1. 파일 내려받기**
+- 👉 [discover-update.zip 내려받기](https://github.com/leegeonhyeop/ghsqkq/raw/main/apply/discover-update.zip)
+- 압축을 풀면 `discover` 폴더 안에 파일 2개가 있어요: `index.html`, `hero-table.webp`
+
+**2. 실제 사이트 저장소에 올리기**
+1. GitHub에서 실제 사이트 저장소를 열고 **`discover` 폴더**로 들어가요. (`index.html`, `stores.js`가 있는 폴더)
+2. 오른쪽 위 **Add file → Upload files**를 눌러요.
+3. 압축 푼 `discover` 폴더 **안의 파일 2개**(`index.html`, `hero-table.webp`)를 끌어다 놓아요.
+   - `index.html`은 기존 파일을 **덮어써요.** (그래서 바로 적용돼요)
+4. 아래 초록색 **Commit changes**를 눌러요.
+
+**3. 확인하기**
+1~2분 뒤 실제 사이트 `/discover/`를 열고 `Ctrl+Shift+R`(맥은 `Cmd+Shift+R`)로 새로고침해요.
+
+> ✅ 2026-12-01에 확인한 결과, 지금 실제 사이트의 `index.html`은 이 수정을 시작한 파일과 **완전히 같아요.**
+> 그래서 덮어써도 다른 내용이 사라지지 않아요.
+> 단, 그 뒤에 실제 사이트의 `index.html`을 따로 고쳤다면 덮어쓰지 말고 아래 "직접 고치는 방법"을 써 주세요.
+
+---
+
+## 직접 고치는 방법 (파일을 덮어쓰기 싫을 때)
+
 바뀐 건 딱 3가지예요.
 
 | | 무엇을 | 어디서 |
