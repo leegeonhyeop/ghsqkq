@@ -336,24 +336,23 @@ button:active,.card:active,.nav a:active,.tabbar a:active,.dcard:active{transfor
 .vchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.vchips span{font-size:11px;padding:2px 7px;border-radius:999px;background:#fff}.vchips .no{color:var(--clay-press)}
 .skip{align-self:center;font-size:12px;font-weight:700;color:var(--husk);background:#fff;box-shadow:var(--sh-card);border-radius:999px;padding:6px 12px}
 
-/* ---------- 첫 화면 배경: 한상 사진 (2026-12) ----------
-   배경 이미지(2400x1000): 삼베 식탁보 무늬 위 오른쪽에 한상 사진, 사진 가장자리는 흐리게 번지며 무늬로 이어진다.
-   넓은 화면에서는 글·검색창을 왼쪽에 두어 사진을 가리지 않는다. 되돌리려면 이 블록만 지우면 된다. */
-.hero{background-color:#D2B48C;background-image:linear-gradient(180deg,rgba(250,247,242,0) 84%,var(--canvas) 100%),linear-gradient(90deg,rgba(250,247,242,.9) 0%,rgba(250,247,242,.78) 40%,rgba(250,247,242,0) 62%),url(hero-hansang.webp);background-size:cover,cover,auto 100%;background-position:0 0,0 0,right center;background-repeat:no-repeat;padding-bottom:72px}
+/* ---------- 첫 화면: 한상 사진 (2026-12) ----------
+   글자·검색창이 사진을 가리지 않게, 넓은 화면에서는 왼쪽에 글, 오른쪽에 사진을 나란히 둔다.
+   배경은 사진 속 삼베 식탁보 무늬. 되돌리려면 이 블록과 .hero-photo 한 줄만 지우면 된다. */
+.hero{background:linear-gradient(180deg,rgba(250,247,242,0) 80%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.72),rgba(250,247,242,.72)),url(hero-burlap.webp) center/800px auto;padding-bottom:72px}
 .hero:before{display:none}
+.hero-photo{margin:32px auto 0;max-width:420px}
+.hero-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;box-shadow:0 24px 48px -20px rgba(70,45,20,.45)}
 @media (min-width:1000px){
-  .hero{text-align:left;padding:80px 0 96px}
+  .hero{text-align:left;padding:64px 0 72px}
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);column-gap:64px;align-items:center}
+  .hero .wrap>*{grid-column:1}
+  .hero .wrap>.hero-photo{grid-column:2;grid-row:1/span 5;margin:0;max-width:none}
   .hero h1{margin:0 0 14px;max-width:none}
-  .hero p.lead{margin:0;max-width:540px}
-  .ask{margin:32px 0 0;max-width:600px}
-  .quick{justify-content:flex-start;max-width:620px}
+  .hero p.lead{margin:0;max-width:560px}
+  .ask{margin:32px 0 0;max-width:640px}
+  .quick{justify-content:flex-start;max-width:660px}
   .stats{justify-content:flex-start}
-}
-@media (min-width:1000px) and (max-width:1279px){
-  .ask{max-width:500px}.quick{max-width:520px}.hero p.lead{max-width:480px}
-}
-@media (max-width:999px){
-  .hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 84%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.82),rgba(250,247,242,.82)),url(hero-hansang.webp)}
 }
 
 /* ---------- 덜 둥근 모서리 (2026-12) ----------
@@ -381,6 +380,7 @@ button:active,.card:active,.nav a:active,.tabbar a:active,.dcard:active{transfor
   </form>
   <div class="quick" id="quick"></div>
   <div class="stats" id="stats"></div>
+  <figure class="hero-photo"><img src="hero-hansang.webp" alt="삼베 식탁보 위에 놓인 샐러드, 무침, 말이 요리 한상"></figure>
 </div></section>
 
 <section id="explore"><div class="wrap">
