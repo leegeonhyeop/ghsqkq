@@ -339,8 +339,13 @@ button:active,.card:active,.nav a:active,.tabbar a:active,.dcard:active{transfor
 /* ---------- 첫 화면 배경: 식탁 사진 (2026-12) ----------
    사진 위에 크림색 막을 덮어 글자가 잘 보이게 한다. 가운데는 진하게, 가장자리는 옅게. 아래쪽은 바탕색으로 이어진다.
    되돌리려면 이 블록만 지우면 된다. */
-.hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 70%,var(--canvas) 100%),radial-gradient(ellipse 58% 62% at 50% 46%,rgba(250,247,242,.93) 0%,rgba(250,247,242,.84) 55%,rgba(250,247,242,.5) 100%),url(hero-table.webp);background-size:cover;background-position:center;padding-bottom:80px}
+.hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 88%,var(--canvas) 100%),radial-gradient(ellipse 50% 40% at 50% 50%,rgba(250,247,242,.93) 0%,rgba(250,247,242,.82) 60%,rgba(250,247,242,.35) 100%),url(hero-table.webp);background-size:cover;background-position:center;padding-bottom:80px}
 .hero:before{display:none}
+/* 사진 비율(740:579)과 첫 화면 비율을 맞춰 사진 전체가 잘리지 않고 보이게 한다. 내용은 세로 가운데. */
+@media (min-width:901px){
+  .hero{aspect-ratio:740/579;display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:40px}
+  .hero>.wrap{width:100%}
+}
 @media (max-width:900px){
   .hero{background-image:linear-gradient(180deg,rgba(250,247,242,0) 75%,var(--canvas) 100%),linear-gradient(rgba(250,247,242,.84),rgba(250,247,242,.84)),url(hero-table.webp);padding-bottom:48px}
 }
